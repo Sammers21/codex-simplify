@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simplify"
+  short_description: "Review changed code with three agents"
+  default_prompt: "Use $simplify to review changed code for reuse, quality, and efficiency, then fix the issues found."
