@@ -1,8 +1,10 @@
 # codex-simplify
 
-Codex skill for reviewing local code changes with three parallel review agents:
-code reuse, code quality, and efficiency. The main agent aggregates the findings,
-applies worthwhile fixes, and reports verification.
+Codex skill for reviewing local code changes with four parallel review agents:
+reuse, simplification, efficiency, and altitude. The main agent aggregates the
+findings, applies worthwhile fixes, and reports verification.
+
+Quality only. It does not hunt for correctness bugs.
 
 ## Install
 
